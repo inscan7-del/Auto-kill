@@ -6,7 +6,7 @@ local LocalPlayer = PlayerService.LocalPlayer
 local CharacterModel = LocalPlayer.Character or LocalPlayer.CharacterAdded:Wait()
 
 local ScriptLibrary = loadstring(game:HttpGet("https://raw.githubusercontent.com/p4020854-hub/Lb/refs/heads/main/X", true))()
-local MainWindow = ScriptLibrary:AddWindow(string.format("Genesis Hub | Hello %s", LocalPlayer.DisplayName), {
+local MainWindow = ScriptLibrary:AddWindow(string.format("صنع من يوسف  | منور🔥 %s", LocalPlayer.DisplayName), {
     ["min_size"] = Vector2.new(400, 870),
     ["can_resize"] = true,
     ["main_color"] = Color3.fromRGB(0, 0, 0)
@@ -285,4 +285,5 @@ end)
 CreditsTab:AddLabel("Script Made by: Demon_misteriousX")
 CreditsTab:AddButton("Copy Discord Link", function()
     setclipboard("https://discord.gg/hsTsbjh")
+
 end)
